@@ -1,0 +1,2 @@
+Leader:     Port = COM4     Power = 5v
+Follower:   Port = COM6     Power = 12v
